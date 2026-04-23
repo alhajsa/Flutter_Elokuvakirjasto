@@ -1,7 +1,11 @@
 {
   "permissions": {
     "allow": [
-      "Bash(git -C c:/elokuvakirjasto/elokuvakirjasto status)"
+      "Bash(git -C c:/elokuvakirjasto/elokuvakirjasto status)",
+      "Bash(git -C c:/elokuvakirjasto/elokuvakirjasto diff --cached --stat)",
+      "Bash(git -C c:/elokuvakirjasto/elokuvakirjasto status --short)",
+      "Bash(git -C c:/elokuvakirjasto/elokuvakirjasto log --oneline)",
+      "Bash(git -C c:/elokuvakirjasto/elokuvakirjasto show --stat HEAD)"
     ]
   }
 }
